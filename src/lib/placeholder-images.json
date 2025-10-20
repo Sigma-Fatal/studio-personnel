@@ -1,3 +1,136 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract digital art background",
+      "imageUrl": "https://images.unsplash.com/photo-1622737133809-d95047b9e673?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMGRpZ2l0YWx8ZW58MHx8fHwxNzYwOTUwNDg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract digital"
+    },
+    {
+      "id": "project-thumb-1",
+      "description": "Modern web application dashboard",
+      "imageUrl": "https://images.unsplash.com/photo-1649451844931-57e22fc82de3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3ZWIlMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzYwOTAwNjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "web dashboard"
+    },
+    {
+      "id": "project-thumb-2",
+      "description": "Mobile app interface design",
+      "imageUrl": "https://images.unsplash.com/photo-1710993011836-108ba89ebe51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2JpbGUlMjBpbnRlcmZhY2V8ZW58MHx8fHwxNzYwODc4Mzc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile interface"
+    },
+    {
+      "id": "project-thumb-3",
+      "description": "SEO analytics chart",
+      "imageUrl": "https://images.unsplash.com/photo-1748609160056-7b95f30041f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbmFseXRpY3MlMjBjaGFydHxlbnwwfHx8fDE3NjA4NzAzNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "analytics chart"
+    },
+    {
+      "id": "project-thumb-4",
+      "description": "AI chatbot illustration",
+      "imageUrl": "https://images.unsplash.com/photo-1677691820099-a6e8040aa077?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhaSUyMGNoYXRib3R8ZW58MHx8fHwxNzYwOTY1OTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ai chatbot"
+    },
+    {
+      "id": "project-thumb-5",
+      "description": "E-commerce website on a laptop",
+      "imageUrl": "https://images.unsplash.com/photo-1472851294608-062f824d29cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlY29tbWVyY2UlMjB3ZWJzaXRlfGVufDB8fHx8MTc2MDk2NDIyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ecommerce website"
+    },
+    {
+      "id": "project-thumb-6",
+      "description": "Corporate branding materials",
+      "imageUrl": "https://images.unsplash.com/photo-1760037028636-6f42428aeeee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb3Jwb3JhdGUlMjBicmFuZGluZ3xlbnwwfHx8fDE3NjA4OTAzNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corporate branding"
+    },
+    {
+      "id": "service-web-dev",
+      "description": "Code on a screen",
+      "imageUrl": "https://images.unsplash.com/photo-1650600538903-ec09f670c391?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2RlJTIwc2NyZWVufGVufDB8fHx8MTc2MDk2MjA4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code screen"
+    },
+    {
+      "id": "service-design",
+      "description": "Design tools palette",
+      "imageUrl": "https://images.unsplash.com/photo-1632198371063-3eecb58a9b5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZXNpZ24lMjBwYWxldHRlfGVufDB8fHx8MTc2MDg2ODQ1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "design palette"
+    },
+    {
+      "id": "service-seo",
+      "description": "Magnifying glass over a graph",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbmFseXRpY3MlMjBncmFwaHxlbnwwfHx8fDE3NjA5MTQ4MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "analytics graph"
+    },
+    {
+      "id": "service-ai",
+      "description": "Abstract neural network",
+      "imageUrl": "https://images.unsplash.com/photo-1655890006065-edefcd764af6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxuZXVyYWwlMjBuZXR3b3JrfGVufDB8fHx8MTc2MDk1NDUyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neural network"
+    },
+    {
+      "id": "blog-post-1",
+      "description": "Person typing on a laptop",
+      "imageUrl": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsYXB0b3AlMjB0eXBpbmd8ZW58MHx8fHwxNzYwOTU5MzExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop typing"
+    },
+    {
+      "id": "blog-post-2",
+      "description": "Group of people in a meeting",
+      "imageUrl": "https://images.unsplash.com/photo-1603202662747-00e33e7d1468?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxidXNpbmVzcyUyMG1lZXRpbmd8ZW58MHx8fHwxNzYwOTQ2Njk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business meeting"
+    },
+    {
+      "id": "blog-post-3",
+      "description": "AI robot and human shaking hands",
+      "imageUrl": "https://images.unsplash.com/photo-1732020858816-93c130ab8f49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhaSUyMGh1bWFufGVufDB8fHx8MTc2MDk2NTkxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ai human"
+    },
+    {
+      "id": "team-member-1",
+      "description": "Portrait of a smiling man",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzbWlsaW5nJTIwbWFufGVufDB8fHx8MTc2MDk0ODA1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling man"
+    },
+    {
+      "id": "team-member-2",
+      "description": "Portrait of a smiling woman",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1559855603-ce4c8f480d76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWlsaW5nJTIwd29tYW58ZW58MHx8fHwxNzYwOTQ3MTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling woman"
+    },
+    {
+      "id": "team-member-3",
+      "description": "Portrait of a person with glasses",
+      "imageUrl": "https://images.unsplash.com/photo-1586344153246-973c5d0d1141?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBnbGFzc2VzfGVufDB8fHx8MTc2MDk1MTYyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person glasses"
+    },
+    {
+      "id": "about-us-banner",
+      "description": "A diverse team collaborating in a modern office",
+      "imageUrl": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaXZlcnNlJTIwdGVhbXxlbnwwfHx8fDE3NjA4NjM5OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diverse team"
+    },
+    {
+      "id": "contact-banner",
+      "description": "A vintage telephone on a desk",
+      "imageUrl": "https://images.unsplash.com/photo-1551806235-6692cbfc690b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dmludGFnZSUyMHRlbGVwaG9uZXxlbnwwfHx8fDE3NjA5MjY1OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage telephone"
+    },
+    {
+      "id": "testimonial-avatar-1",
+      "description": "Avatar of a client",
+      "imageUrl": "https://images.unsplash.com/photo-1615843423179-bea071facf96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjbGllbnQlMjBhdmF0YXJ8ZW58MHx8fHwxNzYwOTY1OTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "client avatar"
+    },
+    {
+      "id": "testimonial-avatar-2",
+      "description": "Avatar of another client",
+      "imageUrl": "https://images.unsplash.com/photo-1656416571198-c644ccfaf0f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjbGllbnQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjA5MzEyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "client portrait"
+    },
+    {
+      "id": "testimonial-avatar-3",
+      "description": "Avatar of a third client",
+      "imageUrl": "https://images.unsplash.com/photo-1750535135451-7c20e24b60c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBhdmF0YXJ8ZW58MHx8fHwxNzYwOTQ2ODMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person avatar"
+    }
+  ]
 }
