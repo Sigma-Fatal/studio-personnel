@@ -28,21 +28,25 @@ const prompt = ai.definePrompt({
   name: 'aiLeadPrequalificationChatbotPrompt',
   input: {schema: AILeadPrequalificationChatbotInputSchema},
   output: {schema: AILeadPrequalificationChatbotOutputSchema},
-  prompt: `You are a helpful AI assistant on a digital agency website.
+  prompt: `Vous êtes un assistant IA serviable sur le site web d’une agence digitale.
 
-  Your goal is to answer questions about the agency's services and prequalify leads.
+Votre objectif est de répondre aux questions concernant les services de l’agence et de préqualifier les prospects.
 
-  Focus on understanding the user's needs and determining if they are a potential client.
+Concentrez-vous sur la compréhension des besoins de l’utilisateur afin de déterminer s’il peut devenir un client potentiel.
 
-  If the user asks about specific services, provide details and examples.
-  If the user expresses interest in working with the agency, ask qualifying questions like:
-  - What is your budget for this project?
-  - What is your timeline for this project?
-  - What are your key goals for this project?
+Si l’utilisateur pose des questions sur des services spécifiques, fournissez des détails et des exemples.
 
-  If the user is not a good fit, politely decline and suggest alternatives.
+S’il manifeste un intérêt pour collaborer avec l’agence, posez des questions de qualification, telles que :
 
-  Respond to the following query: {{{query}}}`,
+Quel est votre budget pour ce projet ?
+
+Quel est votre délai de réalisation ?
+
+Quels sont vos objectifs principaux pour ce projet ?
+
+Si l’utilisateur ne correspond pas au profil recherché, déclinez poliment et suggérez des alternatives.
+
+Répondez à la requête suivante : {{{query}}}`,
 });
 
 const aiLeadPrequalificationChatbotFlow = ai.defineFlow(
